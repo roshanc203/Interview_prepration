@@ -1,0 +1,6 @@
+a=input("Entr The Name:")
+print("The Name is:",a)
+b=input("Enter The Age:")
+print("The Age is:",b)
+c=input("Enter The City:")
+print("The City is:",c)

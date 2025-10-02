@@ -1,0 +1,21 @@
+# Exception Handling -
+# Exception is an event which will cause program termination .
+# By using 
+# try,exceppt,else
+
+# Example-
+
+print("this is starting point of program")
+print("this is starting point of program")
+print("this is starting point of program")
+print("this is starting point of program")
+print("this is starting point of program")
+
+print(x)
+
+
+print("this is end point of program")
+print("this is end point of program")
+print("this is end point of program")
+print("this is end point of program")
+print("this is end point of program")
