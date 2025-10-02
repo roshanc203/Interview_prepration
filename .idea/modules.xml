@@ -2,7 +2,11 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+<<<<<<< HEAD
       <module fileurl="file://$PROJECT_DIR$/.idea/Selenium.iml" filepath="$PROJECT_DIR$/.idea/Selenium.iml" />
+=======
+      <module fileurl="file://$PROJECT_DIR$/.idea/APITestingRequests.iml" filepath="$PROJECT_DIR$/.idea/APITestingRequests.iml" />
+>>>>>>> 449a421 (upload on 2/10/2025-2)
     </modules>
   </component>
 </project>
